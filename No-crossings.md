@@ -1,7 +1,3 @@
-[Back to diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
-
-***
-
 This page is inspired by rule two in Geert Bellkeens' blog post [5 rules for better UML diagrams](http://bellekens.com/2012/02/21/uml-best-practice-5-rules-for-better-uml-diagrams/).
 
 Diagrams with crossing lines are difficult to read. Therefore, no lines in a diagram should cross each other. If this is not possible, try splitting the diagram into several smaller diagrams, and also evaluate if all relationships are correct and have to be viewed in the current diagram. Remember that [each diagram shall focus on a few elements, and have a defined perspective](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Less-is-more).

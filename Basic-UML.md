@@ -1,5 +1,3 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
-***
 ## Basic UML
 * [Introduction to UML](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Introduction-to-UML)
 * [Levels of abstraction](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Level-of-abstraction)

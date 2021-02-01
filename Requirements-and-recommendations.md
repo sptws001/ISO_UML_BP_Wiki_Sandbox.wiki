@@ -1,5 +1,3 @@
-[Home](https://github.com/ISO-TC211/UML-Best-Practices/wiki)
-***
 Several ISO/TC211 standards and technical specifications have relevant rules and recommendations for UML modelling. Some of the rules and recommendations are included in descriptions on this wiki, but anyone working with UML models for geographic information should know the main documents. 
 
 ## 19103 - Conceptual schema language

@@ -1,9 +1,3 @@
-[Back to modelling](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-modelling)
-
-[Back to diagram design](https://github.com/ISO-TC211/UML-Best-Practices/wiki/Best-practices-for-diagram-design)
-
-***
-
 # What are constraints
 A constraint is a "_condition or restriction expressed in natural language text or in a machine readable language for the purpose of declaring some of the semantics of an element_" (ref. ISO19103). Constraints are important as they add precision to the models, for instance by setting conditions under which an attribute is mandatory. Expressing constraints at the conceptual level is important for validation, management and maintenance of data.
 

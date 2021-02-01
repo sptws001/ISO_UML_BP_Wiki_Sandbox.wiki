@@ -1,21 +1,21 @@
 # UML Best Practices (BP) wiki
 * [Home][Home]
-* [Basic-UML][Basic UML]
-  * [Introduction-to-UML][Introduction to UML]
-  * [Level-of-abstraction][Level of abstraction]
-  * [Reference-material][Reference material]
+* [Basic UML][Basic UML]
+  * [Introduction to UML][Introduction to UML]
+  * [Reference material][Reference material]
 
-* [Requirements-and-recommendations][Requirements and recommendations]
-* [Best-practices-for-modelling][Best practices for modelling]
-* [Best-practices-for-diagram-design][Best practices for diagram design]
-  * [Required-diagrams][Required diagrams]
-  * [Less-is-more][Less is more]
-  * [Parents-up][Parents up]
+* [Requirements and recommendations][Requirements and recommendations]
+* [Best practices for modelling][Best practices for modelling]
+   * [Level of abstraction][Level of abstraction]
+* [Best practices for diagram design][Best practices for diagram design]
+  * [Required diagrams][Required diagrams]
+  * [Less is more][Less is more]
+  * [Parents above children][Parents up]
   * [Orthogonality][Orthogonality]
-  * [No-crossings][No crossings]
-  * [Colours-and-fonts][Colours and fonts]
-  * [Harmonize-sizes][Harmonize sizes]
-  * [Illustrate-classes-from-other-standards][Illustrate classes from other standards]
+  * [No crossing relationships][No crossings]
+  * [Colours and fonts][Colours and fonts]
+  * [Harmonize sizes][Harmonize sizes]
+  * [Illustrate classes from other standards][Illustrate classes from other standards]
   * [Dependencies][Dependencies]
 * [Naming-of-packages,-classes-and-attributes][Naming of packages, classes and attributes]
 * [Definitions][Definitions]
@@ -43,7 +43,6 @@
 * [Model-searches-in-Enterprise-Architect][Model searches in Enterprise Architect]
 * [Scripts-in-Enterprise-Architect][Scripts in Enterprise Architect]
 * [Useful-tools-for-use-in-or-together-with-Enterprise-Architect][Useful tools for use in or together with Enterprise Architect]
-* [Extending-and-profiling-models][Extending and profiling models]
 * [Namespaces][Namespaces]
 * [Diagram-export][Diagram export]
 * [DocumentationOfUmlModels][DocumentationOfUmlModels]
@@ -69,7 +68,6 @@
 [Diagram export]: Diagram-export
 [Documentation]: Documentation
 [DocumentationOfUmlModels]: DocumentationOfUmlModels
-[Extending and profiling models]: Extending-and-profiling-models
 [Generalization]: Generalization
 [Harmonize sizes]: Harmonize-sizes
 [Illustrate classes from other standards]: Illustrate-classes-from-other-standards
